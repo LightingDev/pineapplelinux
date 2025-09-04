@@ -1,0 +1,11 @@
+[Unit]
+Description=Enable GNOME Extensions
+After=graphical.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/enable-extensions.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=graphical.target

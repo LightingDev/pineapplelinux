@@ -1,0 +1,8 @@
+Package: pineapple
+Version: 1.0
+Section: base
+Priority: optional
+Architecture: all
+Depends: gnome-shell, nautilus, gnome-tweaks, gnome-extensions, gdm3
+Maintainer: Yixuan Xu <xuyixuan370@gmail.com>
+Description: Pineapple DE

@@ -1,0 +1,6 @@
+#!/bin/bash
+
+# Enable the systemd service
+systemctl enable pineapple.service
+
+exit 0
